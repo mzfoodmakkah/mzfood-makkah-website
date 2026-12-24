@@ -253,4 +253,7 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://mzfoodmakkah.com/ar/hotel-food-delivery-makkah/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mzfoodmakkah.com/dostavka-edy-v-otel-mekka/"/>
   </url>
+  <url>
+    <loc>https://mzfoodmakkah.com/order/</loc>
+  </url>
 </urlset>
