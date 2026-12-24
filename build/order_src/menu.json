@@ -1,0 +1,234 @@
+[
+  {
+    "id": "zhizhig-galnash",
+    "name": "Жижиг-галнаш",
+    "category": "Горячие блюда",
+    "price": 70,
+    "portion": "",
+    "description": "",
+    "image": "assets/styled/zhizhig-galnash.webp",
+    "source": "https://mzfoodksa.github.io/mz-food-menu/MZ_FOOD_menu.html"
+  },
+  {
+    "id": "galnash-chicken",
+    "name": "Галнаш с курицей",
+    "category": "Горячие блюда",
+    "price": 50,
+    "portion": "Курица 300 г · галнаш 300 г · берам 400 г",
+    "description": "Курица, галнаш и берам",
+    "image": "assets/styled/galnash-chicken.webp",
+    "source": "Фото, состав и цена от ресторана, 2026-12-14"
+  },
+  {
+    "id": "borsch",
+    "name": "Борщ",
+    "category": "Горячие блюда",
+    "price": 30,
+    "portion": "500 мл",
+    "description": "",
+    "image": "assets/styled/borsch.webp",
+    "source": "https://mzfoodksa.github.io/mz-food-menu/MZ_FOOD_menu.html"
+  },
+  {
+    "id": "lagman",
+    "name": "Лагман",
+    "category": "Горячие блюда",
+    "price": 35,
+    "portion": "500 мл",
+    "description": "",
+    "image": "assets/styled/lagman.webp",
+    "source": "https://mzfoodksa.github.io/mz-food-menu/MZ_FOOD_menu.html"
+  },
+  {
+    "id": "kotlety",
+    "name": "Котлеты с пюре",
+    "category": "Горячие блюда",
+    "price": 35,
+    "portion": "2 котлеты по 100 гр · пюре 250 гр",
+    "description": "",
+    "image": "assets/styled/kotlety.webp",
+    "source": "https://mzfoodksa.github.io/mz-food-menu/MZ_FOOD_menu.html"
+  },
+  {
+    "id": "plov-sweet",
+    "name": "Сладкий плов с сухофруктами",
+    "category": "Горячие блюда",
+    "price": 30,
+    "portion": "400 гр",
+    "description": "",
+    "image": "assets/styled/plov-sweet.webp",
+    "source": "https://mzfoodksa.github.io/mz-food-menu/MZ_FOOD_menu.html"
+  },
+  {
+    "id": "manty",
+    "name": "Манты",
+    "category": "Горячие блюда",
+    "price": 35,
+    "portion": "11 шт",
+    "description": "",
+    "image": "assets/styled/manty.webp",
+    "source": "https://mzfoodksa.github.io/mz-food-menu/MZ_FOOD_menu.html"
+  },
+  {
+    "id": "pelmeni-broth",
+    "name": "Пельмени с бульоном",
+    "displayName": "Пельмени",
+    "variantLabel": "С бульоном",
+    "group": "pelmeni",
+    "category": "Горячие блюда",
+    "price": 35,
+    "portion": "",
+    "description": "Домашние пельмени с бульоном",
+    "image": "assets/styled/pelmeni-broth.webp",
+    "source": "Новые фотографии по референсу пользователя, одобрены 2026-11-08"
+  },
+  {
+    "id": "pelmeni-no-broth",
+    "name": "Пельмени без бульона",
+    "displayName": "Пельмени",
+    "variantLabel": "Без бульона",
+    "group": "pelmeni",
+    "category": "Горячие блюда",
+    "price": 35,
+    "portion": "",
+    "description": "Домашние пельмени без бульона",
+    "image": "assets/styled/pelmeni-no-broth.webp",
+    "source": "Новые фотографии по референсу пользователя, одобрены 2026-11-08"
+  },
+  {
+    "id": "khingalsh",
+    "name": "Хингалш",
+    "category": "Лепёшки и блины",
+    "price": 25,
+    "portion": "2 шт",
+    "description": "",
+    "image": "assets/styled/khingalsh.webp",
+    "source": "https://mzfoodksa.github.io/mz-food-menu/MZ_FOOD_menu.html"
+  },
+  {
+    "id": "bliny-myaso",
+    "name": "Блины с мясом",
+    "category": "Лепёшки и блины",
+    "price": 35,
+    "portion": "3 шт",
+    "description": "",
+    "image": "assets/styled/bliny-myaso.webp",
+    "source": "https://mzfoodksa.github.io/mz-food-menu/MZ_FOOD_menu.html"
+  },
+  {
+    "id": "bliny-dzhem",
+    "name": "Блины с джемом",
+    "category": "Лепёшки и блины",
+    "price": 25,
+    "portion": "5 шт",
+    "description": "",
+    "image": "assets/styled/bliny-dzhem.webp",
+    "source": "https://mzfoodksa.github.io/mz-food-menu/MZ_FOOD_menu.html"
+  },
+  {
+    "id": "bliny-smetana",
+    "name": "Блины со сметаной",
+    "category": "Лепёшки и блины",
+    "price": 25,
+    "portion": "5 шт",
+    "description": "",
+    "image": "assets/styled/bliny-smetana.webp",
+    "source": "https://mzfoodksa.github.io/mz-food-menu/MZ_FOOD_menu.html"
+  },
+  {
+    "id": "khokham",
+    "name": "Хьокхам",
+    "category": "Лепёшки и блины",
+    "price": 3,
+    "portion": "",
+    "description": "Традиционный чеченский домашний хлеб",
+    "image": "assets/styled/khokham.webp",
+    "source": "https://mzfoodksa.github.io/mz-food-menu/MZ_FOOD_menu.html"
+  },
+  {
+    "id": "chepalgash",
+    "name": "Чепалгаш",
+    "category": "Лепёшки и блины",
+    "price": 25,
+    "portion": "",
+    "description": "Традиционное чеченское блюдо с творогом",
+    "image": "assets/styled/chepalgash.webp",
+    "source": "https://mzfoodksa.github.io/mz-food-menu/MZ_FOOD_menu.html"
+  },
+  {
+    "id": "to-beram",
+    "name": "ТӀо-берам сет",
+    "category": "Лепёшки и блины",
+    "price": 45,
+    "portion": "",
+    "description": "Т1о-берам, хьокхам, варёные яйца и зелень",
+    "image": "assets/styled/to-beram.webp",
+    "source": "https://mzfoodksa.github.io/mz-food-menu/MZ_FOOD_menu.html"
+  },
+  {
+    "id": "vinegret",
+    "name": "Винегрет",
+    "category": "Салаты",
+    "price": 25,
+    "portion": "350 гр",
+    "description": "",
+    "image": "assets/styled/vinegret.webp",
+    "source": "https://mzfoodksa.github.io/mz-food-menu/MZ_FOOD_menu.html"
+  },
+  {
+    "id": "kompot",
+    "name": "Компот из сухофруктов",
+    "category": "Напитки",
+    "price": 18,
+    "portion": "1 л",
+    "description": "",
+    "image": "assets/styled/kompot.webp",
+    "source": "https://mzfoodksa.github.io/mz-food-menu/MZ_FOOD_menu.html"
+  },
+  {
+    "id": "cold-brew-pomegranate",
+    "name": "Колд брю — гранатовый",
+    "category": "Напитки",
+    "price": 20,
+    "portion": "250 мл",
+    "description": "Колд брю с гранатовым вкусом",
+    "image": "assets/styled/cold-brew-pomegranate.webp",
+    "source": "IMG_6381.HEIC — фото пользователя; стиль и цена одобрены 2026-11-08"
+  },
+  {
+    "id": "cold-brew-berries",
+    "name": "Колд брю — ягодный",
+    "category": "Напитки",
+    "price": 20,
+    "portion": "250 мл",
+    "description": "Колд брю с ягодным вкусом",
+    "image": "assets/styled/cold-brew-berries.webp",
+    "source": "IMG_6382.HEIC — фото пользователя; стиль и цена одобрены 2026-11-08"
+  },
+  {
+    "id": "kinza-cola",
+    "name": "Kinza Cola",
+    "displayName": "Kinza",
+    "variantLabel": "Cola",
+    "group": "kinza",
+    "category": "Напитки",
+    "price": 4,
+    "portion": "банка",
+    "description": "",
+    "image": "assets/styled/kinza-cola.webp",
+    "source": "IMG_5655.jpeg — фото пользователя; цена 4 SAR"
+  },
+  {
+    "id": "kinza-orange",
+    "name": "Kinza Orange",
+    "displayName": "Kinza",
+    "variantLabel": "Orange",
+    "group": "kinza",
+    "category": "Напитки",
+    "price": 4,
+    "portion": "банка",
+    "description": "",
+    "image": "assets/styled/kinza-orange.webp",
+    "source": "IMG_5795.png — фото пользователя; цена 4 SAR"
+  }
+]
