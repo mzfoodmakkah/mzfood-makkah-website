@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#31553b">
+  <title>MZ Food — домашняя еда в Мекке</title>
+  <meta name="description" content="Чеченская и кавказская кухня MZ Food. Выберите любимые блюда, оформите доставку к отелю в Мекке и согласуйте заказ в WhatsApp.">
+  <meta property="og:title" content="MZ Food — домашняя еда в Мекке">
+  <meta property="og:description" content="Жижиг-галнаш, манты, домашние лепёшки и другие любимые блюда с доставкой к отелю.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://mzfoodmakkah.com/order/">
+  <link rel="icon" href="assets/brand-logo.jpg">
+  <link rel="preload" href="assets/fonts/golos-0.woff2" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/hero.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#menu">Перейти к меню</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../" aria-label="MZ Food, на главную"><img src="assets/brand-logo.jpg" alt="" width="46" height="46"><span>MZ FOOD<small>Кавказская кухня в Мекке</small></span></a>
+      <nav aria-label="Главная навигация"><a href="#menu">Меню</a><a href="#delivery">Доставка</a><a href="../">На сайт MZ FOOD</a></nav>
+      <button class="button header-cart" type="button" data-open-cart aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 7h14l1 14H4L5 7Z"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg><span data-cart-label>Корзина</span><span class="cart-count" data-cart-count>0</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy"><h1 id="hero-title">Домашняя еда<br>в Мекке.</h1><p class="hero-lead">Знакомый вкус. Тёплая забота.</p><p class="hero-description">Чеченская и кавказская кухня с доставкой к вашему отелю. Выбирайте любимые блюда — остальное мы возьмём на себя.</p><a class="button primary" href="#menu">Выбрать блюда</a><p class="hero-note">Доставка — <span data-delivery-price>20 риялов</span><span>Заказ согласуем в WhatsApp</span></p></div>
+      <figure class="hero-photo"><img src="assets/hero.webp" alt="Жижиг-галнаш MZ Food: мясо, галушки и соус" width="1400" height="1050" fetchpriority="high"><figcaption>Жижиг-галнаш<span>Вкус чеченского дома</span></figcaption></figure>
+    </section>
+    <section id="menu" class="menu-section wrap" aria-labelledby="menu-title">
+      <div class="section-heading"><div><h2 id="menu-title">Что приготовим?</h2><p>От сытного обеда до домашних лепёшек.</p></div></div>
+      <div class="menu-toolbar"><div id="categories" class="category-tabs" role="group" aria-label="Категории блюд"></div><label class="search-field"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="sr-only">Найти блюдо</span><input id="menu-search" type="search" placeholder="Найти блюдо" autocomplete="off" maxlength="100"></label></div>
+      <p id="catalog-status" class="catalog-status" role="status">Загружаем меню…</p>
+      <div id="menu-grid" class="menu-grid"></div>
+      <div id="menu-error" class="empty-state" hidden><h3>Меню не загрузилось</h3><p>Проверьте подключение и попробуйте ещё раз.</p><button type="button" class="button secondary" id="retry-menu">Загрузить меню</button></div>
+      <noscript><p>Чтобы выбрать блюда и оформить заказ, включите JavaScript. Для консультации <a href="https://wa.me/966550839208">напишите менеджеру в WhatsApp</a>.</p></noscript>
+    </section>
+    <section class="delivery-section wrap" id="delivery" aria-labelledby="delivery-title">
+      <div><h2 id="delivery-title">Приготовим.<br>Привезём к отелю.</h2><p class="delivery-lead">Вы отдыхаете — мы заботимся об обеде.</p></div>
+      <div class="delivery-details"><div><h3>Выберите блюда</h3><p>Соберите корзину и укажите, сколько порций нужно.</p></div><div><h3>Оставьте имя и отель</h3><p>Доставка по Мекке — <span data-delivery-price>20 риялов</span>. Она сразу включена в итог корзины.</p></div><div><h3>Согласуем в WhatsApp</h3><p>Менеджер подтвердит наличие блюд, время доставки и способ оплаты. Заказ можно забрать у входа в отель.</p></div></div>
+    </section>
+  </main>
+  <footer class="site-footer wrap"><a class="brand" href="../"><img src="assets/brand-logo.jpg" alt="" width="42" height="42"><span>MZ FOOD<small>Домашняя еда в Мекке</small></span></a><div class="footer-contact"><a href="https://wa.me/966550839208" target="_blank" rel="noopener">+966 55 083 9208</a><a href="https://www.instagram.com/mzfoodksa/" target="_blank" rel="noopener">@mzfoodksa</a></div><div class="footer-meta"><span>Omran Ibn Hisn St, Al Zahir, Makkah</span><button type="button" class="text-button" data-open-privacy>Обработка данных</button><span>© 2026 MZ Food</span></div></footer>
+  <button id="mobile-cart" class="mobile-cart" type="button" data-open-cart aria-haspopup="dialog" hidden><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 7h14l1 14H4L5 7Z"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg><span data-mobile-cart-label>Корзина</span><span class="mobile-count" data-cart-count>0</span></span><strong id="mobile-cart-total"></strong></button>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <dialog id="cart-dialog" class="cart-dialog" aria-labelledby="cart-title">
+    <div class="dialog-header"><div><p class="dialog-kicker" id="dialog-kicker">Ваш заказ</p><h2 id="cart-title" tabindex="-1">Корзина</h2></div><button type="button" class="icon-button close-dialog" data-close-cart aria-label="Закрыть корзину"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <ol class="checkout-progress" id="checkout-progress" aria-label="Этапы заказа"><li data-stage="cart" aria-current="step"><span>1</span>Блюда</li><li data-stage="contact"><span>2</span>Доставка</li></ol>
+    <section id="cart-panel" class="dialog-panel">
+      <div id="cart-empty" class="empty-state"><h3>Здесь будут ваши блюда</h3><p>Добавьте что-нибудь из меню. Стоимость заказа появится здесь.</p><button type="button" class="button primary" data-close-cart>Выбрать блюда</button></div>
+      <div id="cart-content" hidden><div id="cart-items" class="cart-items"></div><div class="order-totals"><div><span>Блюда</span><span data-subtotal></span></div><div><span>Доставка</span><span data-delivery-total></span></div><div class="grand-total"><strong>Итого</strong><strong data-total></strong></div></div><button type="button" id="to-checkout" class="button primary full-width">Перейти к доставке</button><p class="checkout-hint">Оплата после согласования с менеджером.</p><button type="button" class="text-button continue-menu" data-close-cart>Добавить ещё блюда</button></div>
+    </section>
+    <section id="contact-panel" class="dialog-panel" hidden>
+      <div class="compact-summary"><div><span id="checkout-count"></span><strong data-total></strong></div><button type="button" class="text-button" id="back-to-cart">Изменить</button><p>Доставка <span data-delivery-price></span> включена</p></div>
+      <form id="checkout-form" novalidate>
+        <div class="form-field"><label for="customer-name">Ваше имя</label><input id="customer-name" name="name" type="text" autocomplete="name" minlength="2" maxlength="80" placeholder="Как к вам обращаться" required aria-describedby="name-error"><p id="name-error" class="field-error" hidden></p></div>
+        <div class="form-field"><label for="customer-address">Отель или адрес в Мекке</label><input id="customer-address" name="address" type="text" autocomplete="street-address" minlength="5" maxlength="250" placeholder="Название отеля и адрес" required aria-describedby="address-help address-error"><p id="address-help" class="field-help">Так менеджер сможет уточнить место доставки.</p><p id="address-error" class="field-error" hidden></p></div>
+        <div class="form-field"><label for="customer-comment">Пожелания <span>необязательно</span></label><textarea id="customer-comment" name="comment" rows="3" maxlength="500" placeholder="Время доставки, пожелания к блюдам, аллергии" aria-describedby="comment-error"></textarea><p id="comment-error" class="field-error" hidden></p></div>
+        <p class="privacy-note">Откроется чат с MZ Food. Чтобы ресторан получил заказ, отправьте сообщение в WhatsApp. <button type="button" class="text-button" data-open-privacy>О данных</button></p>
+        <button type="submit" id="submit-order" class="button primary full-width">Отправить заказ в WhatsApp</button>
+        <p class="checkout-hint" id="submit-hint">Проверьте текст перед отправкой.</p>
+      </form>
+    </section>
+    <section id="success-panel" class="dialog-panel success-panel" hidden>
+      <div class="success-mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m7 16 6 6L26 9"/></svg></div>
+      <h3>Остался один шаг</h3><p>В WhatsApp уже готово сообщение с заказом. Нажмите в нём «Отправить» — так заказ попадёт к менеджеру.</p><div class="saved-total"><span>С доставкой</span><strong id="saved-total"></strong></div><a id="whatsapp-recovery" class="button primary full-width" rel="noopener">Открыть WhatsApp</a><p class="checkout-hint">Если WhatsApp не открылся, нажмите кнопку выше.</p><button type="button" id="new-order" class="text-button new-order">Собрать новый заказ</button>
+    </section>
+  </dialog>
+  <dialog id="privacy-dialog" class="privacy-dialog" aria-labelledby="privacy-title"><div class="dialog-header"><h2 id="privacy-title">Ваши данные</h2><button type="button" class="text-button" id="close-privacy">Закрыть</button></div><p>Имя, адрес и детали заказа нужны ресторану MZ Food, чтобы согласовать и доставить еду. Сайт готовит сообщение на вашем устройстве и открывает WhatsApp. Ресторан получит данные, когда вы нажмёте «Отправить» в чате.</p><p>Корзина сохраняется в браузере. Имя, адрес и текст заказа остаются в текущей вкладке, чтобы вы могли вернуться из WhatsApp. Сайт не записывает заказ в отдельную базу.</p><p>Не указывайте паспортные данные, пароли и данные банковских карт. По вопросам использования или удаления заявки обратитесь в MZ Food: <a href="https://wa.me/966550839208" target="_blank" rel="noopener">+966 55 083 9208</a>.</p></dialog>
+</body>
+</html>
