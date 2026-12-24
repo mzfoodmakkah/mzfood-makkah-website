@@ -174,32 +174,42 @@ MENU_CATEGORIES = [
         "key": "hot",
         "name": {"ru": "Горячие блюда", "en": "Hot Dishes", "ar": "أطباق ساخنة"},
         "items": [
+            {"key": "zhizhig_galnash", "name": {"ru": "Жижиг-галнаш", "en": "Zhizhig-Galnash", "ar": "جيجيج-غالناش"},
+             "weight": {"ru": "", "en": "", "ar": ""}, "price": 70, "image": "zhizhig_galnash.jpg"},
+            {"key": "galnash_chicken", "name": {"ru": "Галнаш с курицей", "en": "Chicken Galnash", "ar": "غالناش بالدجاج"},
+             "weight": {"ru": "Курица 300 г · галнаш 300 г · берам 400 г", "en": "Chicken 300 g · galnash 300 g · beram 400 g", "ar": "دجاج 300 جم · غالناش 300 جم · بيرام 400 جم"}, "price": 50, "image": "galnash_chicken.jpg"},
             {"key": "borsch", "name": {"ru": "Борщ", "en": "Borscht", "ar": "بورش"},
              "weight": {"ru": "500 мл", "en": "500 ml", "ar": "500 مل"}, "price": 30, "image": "borsch.jpg"},
             {"key": "lagman", "name": {"ru": "Лагман", "en": "Lagman", "ar": "لغمان"},
              "weight": {"ru": "500 мл", "en": "500 ml", "ar": "500 مل"}, "price": 35, "image": "lagman.jpg"},
             {"key": "kotlety", "name": {"ru": "Котлеты с пюре", "en": "Meat Cutlets with Mashed Potato", "ar": "كفتة مع بيوريه بطاطس"},
              "weight": {"ru": "2 котлеты по 100 г + пюре 250 г", "en": "2 cutlets 100 g + mash 250 g", "ar": "قطعتان 100 جم + بيوريه 250 جم"}, "price": 35, "image": "kotlety.jpg"},
-            {"key": "plov_govyadina", "name": {"ru": "Плов с говядиной", "en": "Beef Plov", "ar": "بلوف باللحم البقري"},
-             "weight": {"ru": "450 г", "en": "450 g", "ar": "450 جم"}, "price": 35, "image": "plov_govyadina.jpg"},
             {"key": "plov_sweet", "name": {"ru": "Сладкий плов с сухофруктами", "en": "Sweet Plov with Dried Fruit", "ar": "بلوف حلو بالفواكه المجففة"},
              "weight": {"ru": "400 г", "en": "400 g", "ar": "400 جم"}, "price": 30, "image": "plov_sweet.jpg"},
+            {"key": "manty", "name": {"ru": "Манты", "en": "Manty", "ar": "مانتي"},
+             "weight": {"ru": "11 шт", "en": "11 pcs", "ar": "11 قطعة"}, "price": 35, "image": "manty.jpg"},
+            {"key": "pelmeni", "name": {"ru": "Пельмени", "en": "Pelmeni", "ar": "بيلميني"},
+             "weight": {"ru": "с бульоном или без", "en": "with or without broth", "ar": "بمرقة أو بدونها"}, "price": 35, "image": "pelmeni.jpg"},
         ],
     },
     {
         "key": "bread",
         "name": {"ru": "Лепёшки и блины", "en": "Flatbreads & Pancakes", "ar": "أرغفة وفطائر"},
         "items": [
-            {"key": "khychiny_syr", "name": {"ru": "Хычины с сыром", "en": "Khychiny with Cheese", "ar": "خيتشيني بالجبن"},
-             "weight": {"ru": "", "en": "", "ar": ""}, "price": 25, "image": "khychiny_syr.jpg"},
             {"key": "khingalsh", "name": {"ru": "Хингалш", "en": "Khingalsh", "ar": "خينغالش"},
-             "weight": {"ru": "", "en": "", "ar": ""}, "price": 25, "image": "khingalsh.jpg"},
+             "weight": {"ru": "2 шт", "en": "2 pcs", "ar": "قطعتان"}, "price": 25, "image": "khingalsh.jpg"},
             {"key": "bliny_myaso", "name": {"ru": "Блины с мясом", "en": "Pancakes with Meat", "ar": "فطائر باللحم"},
              "weight": {"ru": "3 шт", "en": "3 pcs", "ar": "3 قطع"}, "price": 35, "image": "bliny_myaso.jpg"},
             {"key": "bliny_dzhem", "name": {"ru": "Блины с джемом", "en": "Pancakes with Jam", "ar": "فطائر بالمربى"},
              "weight": {"ru": "5 шт", "en": "5 pcs", "ar": "5 قطع"}, "price": 25, "image": "bliny_dzhem.jpg"},
             {"key": "bliny_smetana", "name": {"ru": "Блины со сметаной", "en": "Pancakes with Sour Cream", "ar": "فطائر بالقشدة الحامضة"},
              "weight": {"ru": "5 шт", "en": "5 pcs", "ar": "5 قطع"}, "price": 25, "image": "bliny_smetana.jpg"},
+            {"key": "khokham", "name": {"ru": "Хьокхам", "en": "Khokham", "ar": "خوخام"},
+             "weight": {"ru": "", "en": "", "ar": ""}, "price": 3, "image": "khokham.jpg"},
+            {"key": "chepalgash", "name": {"ru": "Чепалгаш", "en": "Chepalgash", "ar": "تشيبالغاش"},
+             "weight": {"ru": "", "en": "", "ar": ""}, "price": 25, "image": "chepalgash.jpg"},
+            {"key": "to_beram", "name": {"ru": "ТӀо-берам сет", "en": "To-Beram Set", "ar": "طقم تو-بيرام"},
+             "weight": {"ru": "", "en": "", "ar": ""}, "price": 45, "image": "to_beram.jpg"},
         ],
     },
     {
@@ -216,6 +226,12 @@ MENU_CATEGORIES = [
         "items": [
             {"key": "kompot", "name": {"ru": "Компот из сухофруктов", "en": "Dried Fruit Compote", "ar": "كمبوت الفواكه المجففة"},
              "weight": {"ru": "1 л", "en": "1 L", "ar": "1 لتر"}, "price": 18, "image": "kompot.jpg"},
+            {"key": "cold_brew_pomegranate", "name": {"ru": "Колд брю — гранатовый", "en": "Cold Brew — Pomegranate", "ar": "كولد برو — رمان"},
+             "weight": {"ru": "250 мл", "en": "250 ml", "ar": "250 مل"}, "price": 20, "image": "cold_brew_pomegranate.jpg"},
+            {"key": "cold_brew_berries", "name": {"ru": "Колд брю — ягодный", "en": "Cold Brew — Berry", "ar": "كولد برو — توت"},
+             "weight": {"ru": "250 мл", "en": "250 ml", "ar": "250 مل"}, "price": 20, "image": "cold_brew_berries.jpg"},
+            {"key": "kinza", "name": {"ru": "Kinza (Cola / Orange)", "en": "Kinza (Cola / Orange)", "ar": "كينزا (كولا / أورانج)"},
+             "weight": {"ru": "банка", "en": "can", "ar": "علبة"}, "price": 4, "image": "kinza.jpg"},
         ],
     },
 ]
@@ -224,7 +240,7 @@ MENU_CATEGORIES = [
 KUNAFA = {"ru": "Кунафа", "en": "Kunafa", "ar": "كنافة"}
 
 # Popular dishes shown on the homepage (subset of the real menu above).
-POPULAR_DISH_KEYS = ["borsch", "plov_govyadina", "lagman", "khychiny_syr", "khingalsh", "bliny_myaso"]
+POPULAR_DISH_KEYS = ["zhizhig_galnash", "galnash_chicken", "borsch", "lagman", "khingalsh", "bliny_myaso"]
 
 HERO = {
     "eyebrow": {
@@ -252,7 +268,7 @@ HERO = {
 WHY_MZFOOD = [
     {"icon": "home", "title": {"ru": "Знакомый вкус вдали от дома", "en": "A familiar taste far from home", "ar": "طعم مألوف بعيدًا عن البيت"},
           "text": {"ru": "Борщ, плов, хингалш, лагман — блюда, к которым вы привыкли.", "en": "Borscht, plov, khingalsh, lagman — the dishes you already know.", "ar": "بورش، بلوف، خينغالش، لغمان — أطباق أنت متعود عليها."}},
-    "icon": "chef", "title": {"ru": "Готовим в Мекке", "en": "Cooked fresh in Makkah", "ar": "نطبخ في مكة"},
+    {"icon": "chef", "title": {"ru": "Готовим в Мекке", "en": "Cooked fresh in Makkah", "ar": "نطبخ في مكة"},
      "text": {"ru": "Halal-еда, приготовленная на месте, а не разогретые полуфабрикаты.", "en": "Halal food prepared here, not reheated ready-meals.", "ar": "أكل حلال يُحضّر في المكان، مش أكل جاهز مسخّن."}},
     {"icon": "truck", "title": {"ru": "Доставка", "en": "Delivery", "ar": "توصيل"},
      "text": {"ru": "По Мекке и в отели — заказ принимаем через WhatsApp.", "en": "Across Makkah and to hotels — order directly on WhatsApp.", "ar": "لكل مكة وللفنادق — الطلب مباشرة عبر واتساب."}},
@@ -351,7 +367,7 @@ UZBEK_CUISINE_PAGE = {
         "en": "Many of the dishes MZ FOOD cooks are shared across Russian, Chechen, Caucasian and Central Asian cuisine. That's why guests from Uzbekistan, Tajikistan and Kyrgyzstan often find a familiar taste here too. If you're looking for Uzbek food in Makkah or a plov you already know, here are a few dishes worth trying.",
         "ar": "كتير من الأطباق اللي بتعملها MZ FOOD مشتركة بين المطبخ الروسي والشيشاني والقوقازي وآسيا الوسطى. عشان كده ضيوف من أوزبكستان وطاجيكستان وقيرغيزستان بيلاقوا عندنا طعم مألوف. لو بتدوّر على أكل أوزبكي في مكة أو بلوف تعرفه كويس، دول كام طبق يستاهلوا التجربة.",
     },
-    "dish_keys": ["plov_govyadina", "lagman", "plov_sweet"],
+    "dish_keys": ["manty", "lagman", "plov_sweet"],
     "note": {
         "ru": "Мы не позиционируем себя как узбекский ресторан — MZ FOOD готовит русскую, чеченскую и кавказскую кухню, часть блюд которой знакома и гостям из Центральной Азии.",
         "en": "We don't present ourselves as an Uzbek restaurant — MZ FOOD cooks Russian, Chechen and Caucasian food, and some of it happens to be familiar to guests from Central Asia too.",
@@ -374,11 +390,11 @@ PLOV_PAGE = {
     },
     "kicker": {"ru": "Мекка", "en": "Makkah", "ar": "مكة"},
     "intro": {
-        "ru": "Плов — одно из самых узнаваемых блюд узбекской, таджикской и в целом среднеазиатской кухни, но его так же готовят и любят в Чечне, на Кавказе и в России. В MZ FOOD есть два варианта плова — сытный плов с говядиной и сладкий плов с сухофруктами.",
-        "en": "Plov is one of the most recognizable dishes of Uzbek, Tajik and Central Asian cuisine in general, but it's also cooked and loved in Chechnya, the Caucasus and Russia. MZ FOOD serves two versions — a hearty beef plov and a sweet plov with dried fruit.",
-        "ar": "البلوف من أشهر أطباق المطبخ الأوزبكي والطاجيكي وآسيا الوسطى بشكل عام، لكنه كمان معروف ومحبوب في الشيشان والقوقاز وروسيا. في MZ FOOD عندنا نسختين من البلوف — بلوف باللحم البقري وبلوف حلو بالفواكه المجففة.",
+        "ru": "Плов — одно из самых узнаваемых блюд узбекской, таджикской и в целом среднеазиатской кухни, но его так же готовят и любят в Чечне, на Кавказе и в России. В MZ FOOD плов готовят сладким — с сухофруктами, по домашнему рецепту. Из той же кухни — манты, которые тоже есть в нашем меню.",
+        "en": "Plov is one of the most recognizable dishes of Uzbek, Tajik and Central Asian cuisine in general, but it's also cooked and loved in Chechnya, the Caucasus and Russia. MZ FOOD cooks a sweet plov with dried fruit, made the home-style way. From the same cuisine — manty, also on our menu.",
+        "ar": "البلوف من أشهر أطباق المطبخ الأوزبكي والطاجيكي وآسيا الوسطى بشكل عام، لكنه كمان معروف ومحبوب في الشيشان والقوقاز وروسيا. في MZ FOOD بنعمل بلوف حلو بالفواكه المجففة، بوصفة بيتية. ومن نفس المطبخ — مانتي، وموجودة كمان في المنيو عندنا.",
     },
-    "dish_keys": ["plov_govyadina", "plov_sweet"],
+    "dish_keys": ["plov_sweet", "manty"],
     "closing_title": {"ru": "Заказать плов", "en": "Order plov", "ar": "اطلب بلوف"},
     "closing_text": {
         "ru": "Заказ принимаем через WhatsApp — доставка по Мекке и в отели.",
@@ -412,17 +428,17 @@ RUSSIAN_CUISINE_PAGE = {
 
 CHECHEN_CUISINE_PAGE = {
     "h1": {
-        "ru": "Чеченская и кавказская кухня в Мекке: хычины и хингалш",
-        "en": "Chechen & Caucasian Food in Makkah: Khychiny and Khingalsh",
-        "ar": "المطبخ الشيشاني والقوقازي في مكة: خيتشيني وخينغالش",
+        "ru": "Чеченская и кавказская кухня в Мекке: жижиг-галнаш и хингалш",
+        "en": "Chechen & Caucasian Food in Makkah: Zhizhig-Galnash and Khingalsh",
+        "ar": "المطبخ الشيشاني والقوقازي في مكة: جيجيج-غالناش وخينغالش",
     },
     "kicker": {"ru": "Мекка", "en": "Makkah", "ar": "مكة"},
     "intro": {
-        "ru": "MZ FOOD готовит настоящие чеченские и кавказские блюда — хычины с сыром, хингалш и лагман, который тоже любят на Кавказе. Знакомый вкус для гостей из Чечни, Дагестана и всего Северного Кавказа, приехавших в Мекку на Умру или Хадж.",
-        "en": "MZ FOOD cooks real Chechen and Caucasian dishes — khychiny with cheese, khingalsh, and lagman, which is loved across the Caucasus too. A familiar taste for guests from Chechnya, Dagestan and the wider North Caucasus visiting Makkah for Umrah or Hajj.",
-        "ar": "MZ FOOD بتطبخ أطباق شيشانية وقوقازية حقيقية — خيتشيني بالجبن، خينغالش، ولغمان اللي كمان بيتحبه في القوقاز. طعم مألوف لضيوف من الشيشان وداغستان وشمال القوقاز جايين مكة للعمرة أو الحج.",
+        "ru": "MZ FOOD готовит настоящие чеченские и кавказские блюда — жижиг-галнаш, хингалш и лагман, который тоже любят на Кавказе. Знакомый вкус для гостей из Чечни, Дагестана и всего Северного Кавказа, приехавших в Мекку на Умру или Хадж.",
+        "en": "MZ FOOD cooks real Chechen and Caucasian dishes — zhizhig-galnash, khingalsh, and lagman, which is loved across the Caucasus too. A familiar taste for guests from Chechnya, Dagestan and the wider North Caucasus visiting Makkah for Umrah or Hajj.",
+        "ar": "MZ FOOD بتطبخ أطباق شيشانية وقوقازية حقيقية — جيجيج-غالناش، خينغالش، ولغمان اللي كمان بيتحبه في القوقاز. طعم مألوف لضيوف من الشيشان وداغستان وشمال القوقاز جايين مكة للعمرة أو الحج.",
     },
-    "dish_keys": ["khychiny_syr", "khingalsh", "lagman"],
+    "dish_keys": ["zhizhig_galnash", "khingalsh", "lagman"],
     "closing_title": {"ru": "Заказать чеченскую кухню", "en": "Order Chechen food", "ar": "اطلب أكل شيشاني"},
     "closing_text": {
         "ru": "Пишите нам в WhatsApp — доставка по Мекке и в отели.",
@@ -466,7 +482,7 @@ HOTEL_DELIVERY_PAGE = {
         "en": "If you're staying at a hotel near the Haram or organizing meals for a pilgrimage group, MZ FOOD delivers home-style halal food straight to you — no need to search the city for a restaurant. We work with individual guests, families, groups and their leaders, as well as tour operators and hotels.",
         "ar": "لو نازل في فندق قريب من الحرم أو بتنظّم أكل لمجموعة حجاج، MZ FOOD هتوصلك أكل بيتي حلال لحد عندك — من غير ما تدوّر على مطعم في المدينة. بنشتغل مع الضيوف الأفراد والعائلات والمجموعات وقادتها، وكمان مع منظمي الرحلات والفنادق.",
     },
-    "dish_keys": ["borsch", "plov_govyadina", "khychiny_syr"],
+    "dish_keys": ["borsch", "zhizhig_galnash", "manty"],
     "closing_title": {"ru": "Организовать доставку в отель", "en": "Arrange hotel delivery", "ar": "نظّم توصيل للفندق"},
     "closing_text": {
         "ru": "Напишите нам в WhatsApp название отеля и количество гостей — подготовим заказ и доставим вовремя.",
@@ -493,9 +509,9 @@ META = {
         "title": {"ru": "Меню — русская, чеченская и кавказская кухня в Мекке — MZ FOOD",
                   "en": "Menu — Russian, Chechen & Caucasian Cuisine in Makkah — MZ FOOD",
                   "ar": "المنيو — مطبخ روسي وشيشاني وقوقازي في مكة — MZ FOOD"},
-        "desc": {"ru": "Полное меню MZ FOOD: борщ, плов, лагман, хычины, хингалш и другие домашние блюда. Все цены в риалах.",
-                  "en": "The full MZ FOOD menu: borscht, plov, lagman, khychiny, khingalsh and other home-style dishes. All prices in SAR.",
-                  "ar": "منيو MZ FOOD الكامل: بورش، بلوف، لغمان، خيتشيني، خينغالش وأطباق بيتية تانية. كل الأسعار بالريال السعودي."},
+        "desc": {"ru": "Полное меню MZ FOOD: жижиг-галнаш, борщ, плов, лагман, манты, хингалш и другие домашние блюда. Все цены в риалах.",
+                  "en": "The full MZ FOOD menu: zhizhig-galnash, borscht, plov, lagman, manty, khingalsh and other home-style dishes. All prices in SAR.",
+                  "ar": "منيو MZ FOOD الكامل: جيجيج-غالناش، بورش، بلوف، لغمان، مانتي، خينغالش وأطباق بيتية تانية. كل الأسعار بالريال السعودي."},
     },
     "about": {
         "title": {"ru": "О нас — MZ FOOD в Мекке", "en": "About MZ FOOD in Makkah", "ar": "من نحن — MZ FOOD في مكة"},
@@ -531,9 +547,9 @@ META = {
         "title": {"ru": "Плов в Мекке — заказать с доставкой | MZ FOOD",
                   "en": "Plov in Makkah — Order with Delivery | MZ FOOD",
                   "ar": "بلوف في مكة — اطلب مع توصيل | MZ FOOD"},
-        "desc": {"ru": "Плов с говядиной и сладкий плов с сухофруктами в Мекке. Домашний вкус, доставка и заказ через WhatsApp.",
-                  "en": "Beef plov and sweet plov with dried fruit in Makkah. Home-style taste, delivery, order on WhatsApp.",
-                  "ar": "بلوف باللحم البقري وبلوف حلو بالفواكه المجففة في مكة. طعم بيتي، توصيل، والطلب عبر واتساب."},
+        "desc": {"ru": "Сладкий плов с сухофруктами в Мекке. Домашний вкус, доставка и заказ через WhatsApp.",
+                  "en": "Sweet plov with dried fruit in Makkah. Home-style taste, delivery, order on WhatsApp.",
+                  "ar": "بلوف حلو بالفواكه المجففة في مكة. طعم بيتي، توصيل، والطلب عبر واتساب."},
     },
     "russian_cuisine": {
         "title": {"ru": "Русская кухня в Мекке — борщ, котлеты | MZ FOOD",
@@ -544,12 +560,12 @@ META = {
                   "ar": "MZ FOOD — مطعم روسي بيتي في مكة: بورش وكفتة مع بيوريه وسلطة فينيغريت وأطباق تانية. الطلب عبر واتساب، وتوصيل في المدينة والفنادق."},
     },
     "chechen_cuisine": {
-        "title": {"ru": "Чеченская и кавказская кухня в Мекке — хычины, хингалш | MZ FOOD",
-                  "en": "Chechen & Caucasian Food in Makkah — Khychiny, Khingalsh | MZ FOOD",
-                  "ar": "أكل شيشاني وقوقازي في مكة — خيتشيني وخينغالش | MZ FOOD"},
-        "desc": {"ru": "MZ FOOD — чеченский и кавказский ресторан домашней кухни в Мекке: хычины с сыром, хингалш, лагман и другие блюда. Заказ через WhatsApp.",
-                  "en": "MZ FOOD — a Chechen and Caucasian restaurant with home-style cooking in Makkah: khychiny with cheese, khingalsh, lagman and more. Order on WhatsApp.",
-                  "ar": "MZ FOOD — مطعم شيشاني وقوقازي بيتي في مكة: خيتشيني بالجبن وخينغالش ولغمان وأطباق تانية. الطلب عبر واتساب."},
+        "title": {"ru": "Чеченская и кавказская кухня в Мекке — жижиг-галнаш, хингалш | MZ FOOD",
+                  "en": "Chechen & Caucasian Food in Makkah — Zhizhig-Galnash, Khingalsh | MZ FOOD",
+                  "ar": "أكل شيشاني وقوقازي في مكة — جيجيج-غالناش وخينغالش | MZ FOOD"},
+        "desc": {"ru": "MZ FOOD — чеченский и кавказский ресторан домашней кухни в Мекке: жижиг-галнаш, хингалш, лагман и другие блюда. Заказ через WhatsApp.",
+                  "en": "MZ FOOD — a Chechen and Caucasian restaurant with home-style cooking in Makkah: zhizhig-galnash, khingalsh, lagman and more. Order on WhatsApp.",
+                  "ar": "MZ FOOD — مطعم شيشاني وقوقازي بيتي في مكة: جيجيج-غالناش وخينغالش ولغمان وأطباق تانية. الطلب عبر واتساب."},
     },
     "lagman": {
         "title": {"ru": "Лагман в Мекке — заказать с доставкой | MZ FOOD",

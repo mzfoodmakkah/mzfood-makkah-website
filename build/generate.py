@@ -121,7 +121,7 @@ def restaurant_schema(lang):
         "url": page_url("home", lang),
         "telephone": CONTACT["phone_tel"],
         "servesCuisine": ["Russian", "Chechen", "Caucasian", "Uzbek", "Central Asian"],
-        "priceRange": "SAR 18-35",
+        "priceRange": "SAR 3-70",
         "address": {
             "@type": "PostalAddress",
             "streetAddress": CONTACT["address_line"],
@@ -343,7 +343,7 @@ def home_body(lang):
       <h1>{HERO['h1'][lang]}</h1>
       <p class="lede">{HERO['sub'][lang]}</p>
       <div class="hero-actions">
-        <a class="btn btn-whatsapp" href="{wa_link('order', 'home')[lang]}">{icon('whatsapp',20)}{CTA['order_whatsapp'][lang]}</a>
+        {f'<a class="btn btn-whatsapp" href="{BASE_PATH}/order/">' + icon('whatsapp',20) + 'Заказать онлайн</a>' if lang == "ru" else f'<a class="btn btn-whatsapp" href="{wa_link("order", "home")[lang]}">' + icon('whatsapp',20) + CTA['order_whatsapp'][lang] + '</a>'}
         <a class="btn btn-outline" href="{page_path('menu', lang)}">{CTA['view_menu'][lang]}</a>
       </div>
       <div class="hero-badges">
@@ -521,7 +521,7 @@ def menu_body(lang):
     {cats_html}
     {off_menu}
     <div class="section-cta-row" style="flex-direction:column;gap:16px;align-items:center;">
-      <a class="btn btn-whatsapp btn-block" href="{wa_link('order', 'menu')[lang]}" style="max-width:360px;">{icon('whatsapp',20)}{CTA['order_whatsapp'][lang]}</a>
+      {f'<a class="btn btn-whatsapp btn-block" href="{BASE_PATH}/order/" style="max-width:360px;">' + icon('whatsapp',20) + 'Выбрать блюда и оформить заказ онлайн</a>' if lang == "ru" else f'<a class="btn btn-whatsapp btn-block" href="{wa_link("order", "menu")[lang]}" style="max-width:360px;">' + icon('whatsapp',20) + CTA['order_whatsapp'][lang] + '</a>'}
       <a href="{page_path('hotel_delivery', lang)}" style="font-weight:700;text-decoration:underline;">{ {"ru":"Готовите для группы или отеля? Смотрите условия доставки","en":"Ordering for a group or hotel? See delivery details","ar":"بتطلب لمجموعة أو فندق؟ شوف تفاصيل التوصيل"}[lang] } →</a>
     </div>
     <div class="menu-note" style="margin-top:24px;text-align:center;">
@@ -884,6 +884,10 @@ def build_sitemap():
         entries.append(f"""  <url>
     <loc>{url}</loc>{alt_links}
   </url>""")
+    # Russian-only interactive order page — no hreflang siblings in other languages.
+    entries.append(f"""  <url>
+    <loc>{BASE_URL.rstrip('/')}/order/</loc>
+  </url>""")
     xml = f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
@@ -913,6 +917,13 @@ def copy_assets():
     src_dishes = os.path.join(os.path.dirname(__file__), "dishes")
     if os.path.isdir(src_dishes):
         shutil.copytree(src_dishes, dst_dishes, dirs_exist_ok=True)
+    # Interactive single-page ordering experience (menu cart -> WhatsApp checkout),
+    # merged in from the standalone mz-food-github.zip site. Russian-only for now;
+    # served at /order/ alongside the main trilingual site, not instead of it.
+    src_order = os.path.join(os.path.dirname(__file__), "order_src")
+    if os.path.isdir(src_order):
+        dst_order = os.path.join(REPO_ROOT, "order")
+        shutil.copytree(src_order, dst_order, dirs_exist_ok=True)
 
 
 def clean_old_build():
